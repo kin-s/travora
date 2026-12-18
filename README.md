@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TRAVORA
 
-## Getting Started
+> **Discover more. Travel better.**
 
-First, run the development server:
+TRAVORA is an international-ready luxury travel and tour marketplace connecting discerning travellers with verified boutique operators, curated destinations, and AI-assisted trip planning.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Brand Identity
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Token | Hex | Usage |
+|---|---|---|
+| Primary Background | `#0B1424` | Page canvas |
+| Secondary Navy | `#14243A` | Panels, cards, navbar |
+| Champagne Gold | `#D8BD83` | Accents, CTAs, highlights |
+| Ivory | `#F5F2EA` | Primary typography |
+| Tagline | — | Discover more. Travel better. |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Product Vision (Three Connected Experiences)
 
-To learn more about Next.js, take a look at the following resources:
+1. **Traveller Platform** — Destination discovery, tour exploration, booking requests, personal dashboard, and AI trip planning.
+2. **Travel Operator Dashboard** — Company profiles, tour management, pricing, availability, booking management, and customer communication.
+3. **Admin Dashboard** — Operator verification, platform oversight, user management, tour moderation, and reporting.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+- **Framework:** Next.js 16 (App Router, Turbopack)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS 4 + custom luxury design tokens
+- **Animation:** Framer Motion
+- **Icons:** Lucide React
+- **Backend / Auth / Storage:** Supabase (PostgreSQL, Auth, Storage, RLS)
+- **Version Control:** Git & GitHub
+- **Deployment:** Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
+
+```text
+travora/
+├── docs/
+│   ├── architecture.md
+│   └── day-1-report.md
+├── public/
+├── src/
+│   ├── app/
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   └── lib/
+│       └── supabase/
+│           ├── client.ts
+│           └── server.ts
+├── supabase/
+│   └── schema.sql
+├── .env.local              # Local secrets (ignored by Git)
+├── next.config.ts
+├── package.json
+└── tsconfig.json
